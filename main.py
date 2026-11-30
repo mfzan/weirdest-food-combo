@@ -14,8 +14,8 @@ import sys
 
 ENTRY = (
     "Hot sauce on vanilla ice cream is a peace treaty: "
-    "the cold tames the chilli, the chilli wakes the vanilla up, "
-    "and they sign it on your tongue."
+    "the cold tames the chilli, the chilli wakes the vanilla "
+    "from its sweet coma, and they sign it on your tongue."
 )
 
 
